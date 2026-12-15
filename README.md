@@ -1,12 +1,13 @@
+
 # 👋 Hi, I'm Munjala Tejesh Goud
 
 ### AI/ML Engineer | Deep Learning | Federated Learning | Full-Stack Developer
 
 Building intelligent systems, exploring emerging AI technologies, and turning ideas into practical solutions.
 
-\<p align="left">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=mtejeshgoud&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=mtejeshgoud\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-\</p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=mtejeshgoud&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
 ---
 
@@ -43,33 +44,33 @@ A voice journaling application featuring authentication, voice transcription, an
 
 **Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c,js](https://skillicons.dev/icons?i=python,java,c,js)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js" />
+</p>
 
 **AI / Machine Learning**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch](https://skillicons.dev/icons?i=pytorch)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch" />
+</p>
 
 **Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,vite](https://skillicons.dev/icons?i=html,css,react,vite)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+</p>
 
 **Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,flask](https://skillicons.dev/icons?i=nodejs,express,fastapi,flask)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
+</p>
 
 **Databases and Infrastructure**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,redis,docker,aws,gcp,git,github](https://skillicons.dev/icons?i=mongodb,mysql,redis,docker,aws,gcp,git,github)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis,docker,aws,gcp,git,github" />
+</p>
 
 **Additional Tools:** Pandas, NumPy, Scikit-learn, MQTT, Flower, REST APIs.
 
@@ -77,25 +78,35 @@ A voice journaling application featuring authentication, voice transcription, an
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=mtejeshgoud&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mtejeshgoud\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mtejeshgoud&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mtejeshgoud\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mtejeshgoud&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mtejeshgoud&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=mtejeshgoud&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mtejeshgoud\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mtejeshgoud&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/MTejeshGoud](https://github.com/MTejeshGoud)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/tejeshgoud-munjala/](https://www.linkedin.com/in/tejeshgoud-munjala/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/tejesh_3005/](https://leetcode.com/tejesh_3005/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/MTejeshGoud">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/tejeshgoud-munjala/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/tejesh_3005/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
 
-📧 **Email:** [tejeshgoudmunjala@gmail.com](mailto\:tejeshgoudmunjala@gmail.com)
+📧 **Email:** tejeshgoudmunjala@gmail.com
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 Learn continuously. Build consistently. Innovate fearlessly.\</b>
-\</p>
+<p align="center">
+  <b>💡 Learn continuously. Build consistently. Innovate fearlessly.</b>
+</p>
